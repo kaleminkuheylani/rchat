@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+body {
+  @apply m-0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+.fuchia,.genders:hover, .items:hover{
+  background-color: rgb(236 ,72 ,153);
+  transition-delay: 500ms;
+}
+.fuchia:hover{
+  background-color: hotpink;
+}
+
+@keyframes my-animation {
+  from{
+    opacity:0;
+  }to{
+    opacity:1;
+    transform: translate(500px,50px);
+  }
+} 
+.modal{
+  animation: my-animation 500ms ease-in-out forwards;
+}
